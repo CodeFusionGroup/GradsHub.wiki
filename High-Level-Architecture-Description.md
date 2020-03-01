@@ -18,11 +18,13 @@ This diagram depicts the system as components from a programmers point of view. 
 This diagram depicts the business logic and the flow of activities in the system. It provides us with an idea of how a user would navigate a process within the system.
 
 [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram.jpg|Activity Diagram]]
+
 ### Physical View
 This diagram is used to describe how we map the software onto hardware. It shows the system's hardware topology and the physical connections they use to communicate with each other.
 
-[[/images/Architecture-Diagrams/Architecture Diagrams-Deployment Diagram.jpg|Deployment Diagram]]
-### Scenario( Use Case View)
+[[/images/Architecture-Diagrams/Architecture Diagrams-Deployment diagram.jpg|Deployment Diagram]]
+
+### Scenario (Use Case View)
 This diagram is used to show the high level requirement of a system. It essentially allows us to encompass the use cases that describe the behavior of our system in our end users and stakeholders views.
 
 [[/images/Architecture-Diagrams/Architecture Diagrams-Use-Case Diagram.jpg|Use-Case Diagram]]
