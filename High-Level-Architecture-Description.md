@@ -27,7 +27,7 @@ This diagram is used to show the high level requirement of a system. It essentia
 
 [[/images/Architecture-Diagrams/Architecture Diagrams-Use-Case Diagram.jpg|Use-Case Diagram]]
 
-## Lastly we decided to include an Entity Relationship Diagram so that we design a database schema use the diagram
+## Lastly we decided to include an Entity Relationship Diagram so that we could design a database schema using the diagram
 
 ### Entity Relationship Diagram (ERD)
 This diagram depicts the relationships between the entities stored in our database. An entity in the database depicts an object which have attributes that define their properties. Thus an ERD defines the logical structure of our database.
