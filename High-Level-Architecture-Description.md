@@ -1,6 +1,6 @@
 # Software Architecture
 
-This document describes the high level architecture of our system. We decided to use the 4+1 View Model ,by Philippe Kruchten, to describe the architecture of our system. We chose this architectural sytle because it contains multiple views for different stakeholders. It contains the development view, logical view, process view, physical view and the scenario(use case view).
+This document describes the high level architecture of our system. We decided to use the 4+1 View Model ,by Philippe Kruchten, to describe the architecture of our system. We chose this architectural style because it contains multiple views for different stakeholders. It contains the development view, logical view, process view, physical view and the scenario(use case view).
 
 ### Logical View
 This diagram depicts the functionality of the system for the end-users. It is essentially the object model design of the system. We decided to use a class diagram because it easily translates into object orientated design principles.
