@@ -9,11 +9,11 @@ This diagram depicts the functionality of the system for the end-users. It is es
 
 ## 2. Development View
 
-    ### Component Diagram       
+### Component Diagram       
     This diagram depicts the system as components from a programmers point of view. It is used to show the structure of the software and how each component can be developed and tested. It illustrates how the various components of the system interact with each other.
 
-    [[/images/Architecture-Diagrams/Architecture Diagrams-Component Diagram.jpg|Component Diagram]]
-    ![Component Diagram](/images/Architecture-Diagrams/Architecture Diagrams-Component Diagram.jpg)*My caption*
+[[/images/Architecture-Diagrams/Architecture Diagrams-Component Diagram.jpg|Component Diagram]]
+![Component Diagram](/images/Architecture-Diagrams/Architecture Diagrams-Component Diagram.jpg)*My caption*
 
 
 ## 3. Process View
