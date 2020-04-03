@@ -4,9 +4,25 @@ This document describes the high level architecture of our system. We decided to
 
 ## 1. Logical View
 
-This diagram depicts the functionality of the system for the end-users. It is essentially the object model design of the system. We decided to use a class diagram because it easily translates into object orientated design principles.
 
-[[/images/Architecture-Diagrams/Architecture Diagrams-Class Diagram.jpg|Class Diagram]]
+
+The two main diagrams which we used are:
+
+- ###  Class Diagram:
+
+    A class diagram depicts the functionality of the system for the end-users. It is essentially used to  construct and visualize the object model design of the system. It depicts the classes , their attributes, their methods and the relatonships among the classes.
+
+    [[/images/Architecture-Diagrams/Architecture Diagrams-Class Diagram.jpg|Class Diagram]]
+
+    *The diagram above depicts the system's classes. It is useful as it easily translates into object orientated design principles. It gives a blueprint (classes) for each object.*
+
+- ###  State Machine Diagram:
+
+    A state machine diagram depicts the state-dependent behaviour of an object. An 0bject in a system may behave differently to the same input based on its current state.
+
+    [[/images/Architecture-Diagrams/Architecture Diagrams-State Machine Diagram.jpg|Class Diagram]]
+
+    *The diagram above depicts the system's different states. The states above are based mainly on the user object.This is because the user will interact with the system and the system will respond differently according to their current state.*
 
 ## 2. Development View
 
@@ -19,6 +35,8 @@ This diagram depicts the functionality of the system for the end-users. It is es
     *The diagram above depicts the system's components. Our system has 3 main components. The android application interacts with the mysql database through the webserver.*
 
 ## 3. Process View
+
+- ###  Component Diagram:
 
 This diagram depicts the business logic and the flow of activities in the system. It provides us with an idea of how a user would navigate a process within the system.
 
