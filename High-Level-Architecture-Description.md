@@ -36,17 +36,19 @@ The two main diagrams which we used are:
 
 ## 3. Process View
 
-- ###  Component Diagram:
-
 This diagram depicts the business logic and the flow of activities in the system. It provides us with an idea of how a user would navigate a process within the system.
 
 [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram.jpg|Activity Diagram]]
 
 ## 4. Physical View
 
-This diagram is used to describe how we map the software onto hardware. It shows the system's hardware topology and the physical connections they use to communicate with each other.
+- ###  Deployment Diagram:
 
-[[/images/Architecture-Diagrams/Architecture Diagrams-Deployment diagram.jpg|Deployment Diagram]]
+    A deployment diagram is used to describe how we map the software onto hardware. It shows the system's hardware topology and the physical connections they use to communicate with each other.
+
+    [[/images/Architecture-Diagrams/Architecture Diagrams-Deployment diagram.jpg|Deployment Diagram]]
+
+    *The diagram above depicts the system's hardware. We use it to model the physical aspects of our object orientated system. We show 3 hardware devices used by our system.*
 
 ## 5. Scenario (Use Case View)
 
