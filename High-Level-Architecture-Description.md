@@ -16,7 +16,9 @@ This diagram depicts the functionality of the system for the end-users. It is es
 
 [[/images/Architecture-Diagrams/Architecture Diagrams-Component Diagram.jpg|Component Diagram]]
 
-![Component Diagram](/images/Architecture-Diagrams/Architecture\Diagrams-Component\Diagram.jpg) *My caption*
+*My caption*
+
+![Component Diagram](/images/Architecture-Diagrams/Architecture\Diagrams-Component\Diagram.jpg) 
 
 
 ## 3. Process View
