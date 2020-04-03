@@ -18,9 +18,6 @@ This diagram depicts the functionality of the system for the end-users. It is es
 
 *My caption*
 
-![Component Diagram](/images/Architecture-Diagrams/Architecture\Diagrams-Component\Diagram.jpg) 
-
-
 ## 3. Process View
 
 This diagram depicts the business logic and the flow of activities in the system. It provides us with an idea of how a user would navigate a process within the system.
