@@ -4,8 +4,6 @@ This document describes the high level architecture of our system. We decided to
 
 ## 1. Logical View
 
-
-
 The two main diagrams which we used are:
 
 - ###  Class Diagram:
@@ -20,7 +18,7 @@ The two main diagrams which we used are:
 
     A state machine diagram depicts the state-dependent behaviour of an object. An 0bject in a system may behave differently to the same input based on its current state.
 
-    [[/images/Architecture-Diagrams/Architecture Diagrams-State Machine Diagram.jpg|Class Diagram]]
+    [[/images/Architecture-Diagrams/Architecture Diagrams-State Machine Diagram.jpg|State Machine Diagram]]
 
     *The diagram above depicts the system's different states. The states above are based mainly on the user object.This is because the user will interact with the system and the system will respond differently according to their current state.*
 
@@ -36,9 +34,19 @@ The two main diagrams which we used are:
 
 ## 3. Process View
 
-This diagram depicts the business logic and the flow of activities in the system. It provides us with an idea of how a user would navigate a process within the system.
+The two main diagrams which we used are:
 
-[[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram.jpg|Activity Diagram]]
+- ###  Activity Diagram:
+
+    An activity diagram depicts the business logic and the flow of activities in the system. It provides us with an idea of how a user would navigate a process within the system.
+
+    [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram.jpg|Activity Diagram]]
+
+    *The diagram above depicts the system's components. The diagram shows the process of the user object.*
+
+- ###  Sequence Diagram:
+
+    [[/images/Architecture-Diagrams/Architecture Diagrams-Sequence Diagram.jpg|Sequence Diagram]]
 
 ## 4. Physical View
 
