@@ -12,11 +12,11 @@ This diagram depicts the functionality of the system for the end-users. It is es
 
 - ###  Component Diagram:
 
-    This diagram depicts the system as components from a programmers point of view. It is used to show the structure of the software and how each component can be developed and tested. It illustrates how the various components of the system interact with each other.
+    A component diagram depicts the system as components from a programmers point of view. It is used to show the structure of the software and how each component can be developed and tested. It illustrates how the various components of the system interact with each other.
 
-[[/images/Architecture-Diagrams/Architecture Diagrams-Component Diagram.jpg|Component Diagram]]
+    [[/images/Architecture-Diagrams/Architecture Diagrams-Component Diagram.jpg|Component Diagram]]
 
-*My caption*
+    *The diagram above depicts the system's components. Our system has 3 main components. The android application interacts with the mysql database through the webserver.*
 
 ## 3. Process View
 
