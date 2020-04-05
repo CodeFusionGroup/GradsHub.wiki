@@ -46,7 +46,11 @@ The two main diagrams which we used are:
 
 - ###  Sequence Diagram:
 
-    [[/images/Architecture-Diagrams/Architecture Diagrams-Sequence Diagram.jpg|Sequence Diagram]]
+    A sequence diagram depicts how objects in the system interact in a sequential order. It also shows the high-level interactions between a user and the system.
+
+    [[/images/Architecture-Diagrams/Architecture Diagrams-Sequence Diagram-Authentication.jpg|Sequence Diagram]]
+
+    *The diagram above depicts the sequence to authentication a user. The diagram describes ,visually, how a user would sequentially authenticate themselves on the system.*
 
 ## 4. Physical View
 
