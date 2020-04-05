@@ -64,9 +64,13 @@ The two main diagrams which we used are:
 
 ## 5. Scenario (Use Case View)
 
-This diagram is used to show the high level requirement of a system. It essentially allows us to encompass the use cases that describe the behavior of our system in our end users and stakeholders views.
+- ###  Use Case Diagram:
 
-[[/images/Architecture-Diagrams/Architecture Diagrams-Use-Case Diagram.jpg|Use-Case Diagram]]
+    This diagram is used to show the high level requirement of a system. It essentially allows us to encompass the use cases that describe the behavior of our system for our end users and stakeholders views.
+
+    [[/images/Architecture-Diagrams/Architecture Diagrams-Use-Case Diagram.jpg|Use-Case Diagram]]
+
+    *The diagram above depicts the entire systems use cases. We used CRUD to help define the major use cases for the system.*
 
 **Lastly we decided to include an Entity Relationship Diagram so that we could design a database schema using the diagram**
 
