@@ -14,13 +14,13 @@ The two main diagrams which we used are:
 
     *The diagram above depicts the system's classes. It is useful as it easily translates into object orientated design principles. It gives a blueprint (classes) for each object.*
 
-- ###  State Machine Diagram:
+- ###  State Diagram:
 
-    A state machine diagram depicts the state-dependent behaviour of an object. An 0bject in a system may behave differently to the same input based on its current state.
+    A state diagram depicts the state-dependent behaviour of an object. An 0bject in a system may behave differently to the same input based on its current state.
 
     [[/images/Architecture-Diagrams/Architecture Diagrams-State Machine Diagram.jpg|State Machine Diagram]]
 
-    *The diagram above depicts the system's different states. The states above are based mainly on the user object.This is because the user will interact with the system and the system will respond differently according to their current state.*
+    *The diagram above depicts the system's different states. The states above are based mainly on the user object.This is because the user will interact with the system and the system will respond differently according to its current state.*
 
 ## 2. Development View
 
