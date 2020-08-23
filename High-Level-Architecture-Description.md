@@ -49,15 +49,18 @@ The two main diagrams which we used are:
 
     An activity diagram depicts the business logic and the flow of activities in the system. It provides us with an idea of how a user would navigate a process within the system.
 
-    - [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram.jpg|Activity Diagram]]
+    - Authentication:
+        [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram.jpg|Activity Diagram]]
 
         *The diagram above depicts the system's components. The diagram shows the authentication process of a user.*
 
-    - [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(Group).jpg|Activity Diagram(Group)]]
+    - Group:
+        [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(Group).jpg|Activity Diagram(Group)]]
 
         *The diagram above depicts the system's components. The diagram shows the process a user would perform to create a research group.*
 
-    - [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(GroupPost).jpg|Activity Diagram(GroupPost)]]
+    - Group Post:
+        [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(GroupPost).jpg|Activity Diagram(GroupPost)]]
 
         *The diagram above depicts the system's components. The diagram shows the process a user would perform to create a post within a research group.*
 
