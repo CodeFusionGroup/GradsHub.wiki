@@ -3,12 +3,12 @@
 This document describes the high level architecture of our system. We decided to use the 4+1 View Model ,by Philippe Kruchten, to describe the architecture of our system. We chose this architectural style because it contains multiple views for different stakeholders. It contains the development view, logical view, process view, physical view and the scenario(use case view).
 
 ## Quick Navigation
-1. [Logical View](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#1-logical-view)
-2. [Development View](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#2-development-view)
-3. [Process View](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#3-process-view)
-4. [Physical View](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#4-physical-view)
-5. [Scenario (Use Case View)](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#5-scenario-use-case-view)
-6. [Additional View](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#1-entity-relationship-diagram-erd)
+1. [Logical View](#1-logical-view)
+2. [Development View](#2-development-view)
+3. [Process View](#3-process-view)
+4. [Physical View](#4-physical-view)
+5. [Scenario (Use Case View)](#5-scenario-use-case-view)
+6. [Additional View](#1-entity-relationship-diagram-erd)
 
 
 ## 1. Logical View
