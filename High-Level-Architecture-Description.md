@@ -2,6 +2,15 @@
 
 This document describes the high level architecture of our system. We decided to use the 4+1 View Model ,by Philippe Kruchten, to describe the architecture of our system. We chose this architectural style because it contains multiple views for different stakeholders. It contains the development view, logical view, process view, physical view and the scenario(use case view).
 
+## Quick Navigation
+1. [Logical View](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#1-logical-view)
+2. [Development View](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#2-development-view)
+3. [Process View](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#3-process-view)
+4. [Physical View](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#4-physical-view)
+5. [Scenario (Use Case View)](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#5-scenario-use-case-view)
+6. [Additional View](https://github.com/CodeFusionGroup/GradsHub/wiki/High-Level-Architecture-Description#1-logical-view#1-entity-relationship-diagram-erd)
+
+
 ## 1. Logical View
 
 The two main diagrams which we used are:
@@ -40,9 +49,17 @@ The two main diagrams which we used are:
 
     An activity diagram depicts the business logic and the flow of activities in the system. It provides us with an idea of how a user would navigate a process within the system.
 
-    [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram.jpg|Activity Diagram]]
+    - [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram.jpg|Activity Diagram]]
 
-    *The diagram above depicts the system's components. The diagram shows the process of the user object.*
+        *The diagram above depicts the system's components. The diagram shows the authentication process of a user.*
+
+    - [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(Group).jpg|Activity Diagram(Group)]]
+
+        *The diagram above depicts the system's components. The diagram shows the process a user would perform to create a research group.*
+
+    - [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(GroupPost).jpg|Activity Diagram(GroupPost)]]
+
+        *The diagram above depicts the system's components. The diagram shows the process a user would perform to create a post within a research group.*
 
 - ###  Sequence Diagram:
 
