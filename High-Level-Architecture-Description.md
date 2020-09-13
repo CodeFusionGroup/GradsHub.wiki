@@ -39,7 +39,7 @@ The two main diagrams which we used are:
 
     [[/images/Architecture-Diagrams/Architecture Diagrams-Component Diagram.jpg|Component Diagram]]
 
-    *The diagram above depicts the system's components. Our system has 3 main components. The android application interacts with the mysql database through the webserver.*
+    *The diagram above depicts the system's components. Our system imteracts with 3 outside components. The android application interacts with the mysql database through the webserver.*
 
 ## 3. Process View
 
@@ -54,7 +54,7 @@ The two main diagrams which we used are:
 
         *The diagram above depicts the system's components. The diagram shows the authentication process of a user.*
 
-    - Group:
+    - Research Group:
         [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(Group).jpg|Activity Diagram(Group)]]
 
         *The diagram above depicts the system's components. The diagram shows the process a user would perform to create a research group.*
@@ -63,14 +63,25 @@ The two main diagrams which we used are:
         [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(GroupPost).jpg|Activity Diagram(GroupPost)]]
 
         *The diagram above depicts the system's components. The diagram shows the process a user would perform to create a post within a research group.*
+    
+    - Messaging:
+        [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(GroupPost).jpg|Activity Diagram(Messaging)]]
+
+        *The diagram above depicts the system's components. The diagram shows the process a user would perform to start a chat and send messages.*
 
 - ###  Sequence Diagram:
 
     A sequence diagram depicts how objects in the system interact in a sequential order. It also shows the high-level interactions between a user and the system.
 
-    [[/images/Architecture-Diagrams/Architecture Diagrams-Sequence Diagram-Authentication.jpg|Sequence Diagram]]
+    - Authentication:
+        [[/images/Architecture-Diagrams/Architecture Diagrams-Sequence Diagram-Authentication.jpg|Sequence Diagram]]
 
-    *The diagram above depicts the sequence to authentication a user. The diagram describes ,visually, how a user would sequentially authenticate themselves on the system.*
+        *The diagram above depicts the sequence to authentication a user. The diagram describes ,visually, how a user would sequentially authenticate themselves on the system.*
+
+    - Research Group:
+        [[/images/Architecture-Diagrams/Architecture Diagrams-Sequence Diagram(Group).jpg|Sequence Diagram]]
+
+        *The diagram above depicts the sequence to create and join a research group. The diagram describes ,visually, how a user would sequentially join an existing research group or to create a new research group.*
 
 ## 4. Physical View
 
@@ -80,7 +91,7 @@ The two main diagrams which we used are:
 
     [[/images/Architecture-Diagrams/Architecture Diagrams-Deployment diagram.jpg|Deployment Diagram]]
 
-    *The diagram above depicts the system's hardware. We use it to model the physical aspects of our object orientated system. We show 3 hardware devices used by our system.*
+    *The diagram above depicts the system's hardware. We use it to model the physical aspects of our object orientated system. Our system is comprised of 4 connected hardware systems.*
 
 ## 5. Scenario (Use Case View)
 
@@ -96,6 +107,6 @@ The two main diagrams which we used are:
 
 ## 1. Entity Relationship Diagram (ERD)
 
-This diagram depicts the relationships between the entities stored in our database. An entity in the database depicts an object which have attributes that define their properties. Thus an ERD defines the logical structure of our database.
+This diagram depicts the relationships between the entities stored in our database. An entity in the database depicts an object which has attributes that define its properties. Thus an ERD defines the logical structure of our database.
 
 [[/images/Architecture-Diagrams/Architecture Diagrams-ERD.jpg|Entity Relationship Diagram]]
