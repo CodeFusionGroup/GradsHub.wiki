@@ -27,9 +27,15 @@ The two main diagrams which we used are:
 
     A state diagram depicts the state-dependent behaviour of an object. An 0bject in a system may behave differently to the same input based on its current state.
 
-    [[/images/Architecture-Diagrams/Architecture Diagrams-State Machine Diagram.jpg|State Machine Diagram]]
+    - Authentication:
+        [[/images/Architecture-Diagrams/Architecture Diagrams-State Diagram(Authentication).jpg|State Machine Diagram]]
 
-    *The diagram above depicts the system's different states. The states above are based mainly on the user object.This is because the user will interact with the system and the system will respond differently according to its current state.*
+        *The diagram above depicts the authentication states of a user's account.The state of the user's account will determine how the user will interact with the system and how the system will respond to the user.*
+
+    - User:
+        [[/images/Architecture-Diagrams/Architecture Diagrams-State Diagram(User).jpg|State Machine Diagram]]
+
+        *The diagram above depicts the states of a user.The state of the user will determine how the user will interact with the system, the system's other users and how the system will respond to the user.*
 
 ## 2. Development View
 
@@ -50,22 +56,22 @@ The two main diagrams which we used are:
     An activity diagram depicts the business logic and the flow of activities in the system. It provides us with an idea of how a user would navigate a process within the system.
 
     - Authentication:
-        [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram.jpg|Activity Diagram]]
+        [[/images/Architecture-Diagrams/Activity Diagram-Authentication.jpg|Activity Diagram]]
 
         *The diagram above depicts the system's components. The diagram shows the authentication process of a user.*
 
     - Research Group:
-        [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(Group).jpg|Activity Diagram(Group)]]
+        [[/images/Architecture-Diagrams/Activity Diagram-Research Group.jpg|Activity Diagram(Group)]]
 
         *The diagram above depicts the system's components. The diagram shows the process a user would perform to create a research group.*
 
     - Group Post:
-        [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(GroupPost).jpg|Activity Diagram(GroupPost)]]
+        [[/images/Architecture-Diagrams/Activity Diagram-Group Post.jpg|Activity Diagram(GroupPost)]]
 
         *The diagram above depicts the system's components. The diagram shows the process a user would perform to create a post within a research group.*
     
     - Messaging:
-        [[/images/Architecture-Diagrams/Architecture Diagrams-Activity Diagram(GroupPost).jpg|Activity Diagram(Messaging)]]
+        [[/images/Architecture-Diagrams/Activity Diagram-Messaging.jpg|Activity Diagram(Messaging)]]
 
         *The diagram above depicts the system's components. The diagram shows the process a user would perform to start a chat and send messages.*
 
@@ -74,14 +80,19 @@ The two main diagrams which we used are:
     A sequence diagram depicts how objects in the system interact in a sequential order. It also shows the high-level interactions between a user and the system.
 
     - Authentication:
-        [[/images/Architecture-Diagrams/Architecture Diagrams-Sequence Diagram-Authentication.jpg|Sequence Diagram]]
+        [[/images/Architecture-Diagrams/Sequence Diagram-Authentication.jpg|Sequence Diagram]]
 
         *The diagram above depicts the sequence to authentication a user. The diagram describes ,visually, how a user would sequentially authenticate themselves on the system.*
 
     - Research Group:
-        [[/images/Architecture-Diagrams/Architecture Diagrams-Sequence Diagram(Group).jpg|Sequence Diagram]]
+        [[/images/Architecture-Diagrams/Sequence Diagram-Research Group.jpg|Sequence Diagram]]
 
         *The diagram above depicts the sequence to create and join a research group. The diagram describes ,visually, how a user would sequentially join an existing research group or to create a new research group.*
+    
+    - Direct Messaging:
+        [[/images/Architecture-Diagrams/Sequence Diagram-Direct Messaging.jpg|Sequence Diagram]]
+
+        *The diagram above depicts the sequence to send a message to another user. The diagram describes ,visually, how a user would sequentially send a message to another user registered on the application.*
 
 ## 4. Physical View
 
